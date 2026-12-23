@@ -1,5 +1,6 @@
 from pages.terms_page import TermsPage
 from pages.personal_info_page import PersonalInfoPage
+from pages.otp_page import OTPPage
 from test_data.signup_data import *
 
 def test_accept_terms(driver):
@@ -21,3 +22,6 @@ def test_accept_terms(driver):
     )
 
     personal_page.click_next()
+
+
+    

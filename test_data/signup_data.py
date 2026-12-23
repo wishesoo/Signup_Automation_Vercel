@@ -6,7 +6,7 @@ email_address = "manjisharma2004@gmail.com"
 phone_no = "9704510506"
 password = "Manjari123@@"
 confirm_password = "Manjari123@@"
-email_verification_code = ""
+otp = ""
 
 # Page 2: About your Agency
 
