@@ -14,7 +14,7 @@ class TermsPage:
 
     def click_get_started(self):
         self.driver.find_element(*self.get_started_button).click()
-        time.sleep(2)
+        time.sleep(1)
 
     def accept_terms(self):
         checkbox = WebDriverWait(self.driver, 10).until(
@@ -23,8 +23,8 @@ class TermsPage:
 
         if checkbox.get_attribute("aria-checked") == "false":
             checkbox.click()
-            time.sleep(2)
+            time.sleep(1)
 
     def click_continue(self):
         self.driver.find_element(*self.continue_button).click()
-        time.sleep(5)
+        time.sleep(3)

@@ -4,7 +4,7 @@ first_name = "Manji"
 last_name = "Sharma"
 email_address = "manjisharma2004@gmail.com"
 phone_no = "9704510506"
-password = "Mmanjari123@@"
+password = "Manjari123@@"
 confirm_password = "Manjari123@@"
 email_verification_code = ""
 

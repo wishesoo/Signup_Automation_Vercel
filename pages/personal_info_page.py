@@ -1,5 +1,5 @@
 from selenium.webdriver.common.by import By
-
+import time
 class PersonalInfoPage:
     def __init__(self, driver):
         self.driver = driver
@@ -23,3 +23,4 @@ class PersonalInfoPage:
 
     def click_next(self):
         self.driver.find_element(*self.next_button).click()  
+        time.sleep(3)
