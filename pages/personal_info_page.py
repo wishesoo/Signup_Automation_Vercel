@@ -5,10 +5,10 @@ class PersonalInfoPage:
         self.driver = driver
 
     # Locators required
-    first_name = (By.ID, "_r_7u_-form-item")
-    last_name = (By.ID, "_r_7v_-form-item")
-    email = (By.ID, "_r_80_-form-item")
-    phone_number = (By.ID, "_r_82_-form-item")
+    first_name = (By.NAME, "firstName")
+    last_name = (By.NAME, "lastName")
+    email = (By.NAME, "email")
+    phone_number = (By.NAME, "phoneNumber")
     password = (By.NAME, "password")
     confirm_password = (By.NAME, "confirmPassword")
     next_button = (By.XPATH, "//button[normalize-space()='Next']")
